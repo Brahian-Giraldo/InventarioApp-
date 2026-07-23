@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>InventarioApp</AssemblyName>
+    <RootNamespace>TechStore.InventarioApp</RootNamespace>
+    <Version>1.0.0</Version>
+    <Description>Gestion de inventario de TechStore SAS.</Description>
+  </PropertyGroup>
+
+</Project>

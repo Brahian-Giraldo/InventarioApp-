@@ -1,0 +1,14 @@
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\obj\Debug\net11.0\Proyecto_Consola.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\obj\Debug\net11.0\Proyecto_Consola.AssemblyInfoInputs.cache
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\obj\Debug\net11.0\Proyecto_Consola.AssemblyInfo.cs
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\obj\Debug\net11.0\Proyecto_Consola.csproj.CoreCompileInputs.cache
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\obj\Debug\net11.0\Proyecto_Consola.genruntimeconfig.cache
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\bin\Debug\net11.0\InventarioApp.exe
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\bin\Debug\net11.0\InventarioApp.deps.json
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\bin\Debug\net11.0\InventarioApp.runtimeconfig.json
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\bin\Debug\net11.0\InventarioApp.dll
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\bin\Debug\net11.0\InventarioApp.pdb
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\obj\Debug\net11.0\InventarioApp.dll
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\obj\Debug\net11.0\refint\InventarioApp.dll
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\obj\Debug\net11.0\InventarioApp.pdb
+C:\Users\brahi\OneDrive\Desktop\code\.NET 4 TRIMESTRE\Proyecto_Consola\obj\Debug\net11.0\ref\InventarioApp.dll
